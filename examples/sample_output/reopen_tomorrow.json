@@ -1,0 +1,14 @@
+[
+  {
+    "tab_id": "tab-103",
+    "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+    "title": "MCP Reference Servers \u2014 Structured Tool Schemas & SDK Patterns",
+    "reason": "Workstream reopen policy (prototype-and-experiment-backlog)"
+  },
+  {
+    "tab_id": "tab-106",
+    "url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+    "title": "VendorData December Changelog \u2014 Warehouse Streaming & Tier Updates",
+    "reason": "Workstream reopen policy (vendor-and-market-radar, prototype-and-experiment-backlog)"
+  }
+]

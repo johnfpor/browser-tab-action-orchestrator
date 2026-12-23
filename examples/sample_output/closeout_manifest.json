@@ -1,0 +1,302 @@
+{
+  "session_id": "synthetic-session-2026-12-22",
+  "profile_id": "synthetic-northstar-cloud",
+  "processed_at": "2026-12-23T06:52:40.719917Z",
+  "total_tabs": 6,
+  "routed_tabs_count": 5,
+  "multi_purpose_tabs_count": 2,
+  "disambiguation_required_count": 1,
+  "closed_tab_ids": [
+    "tab-102",
+    "tab-103",
+    "tab-104",
+    "tab-106"
+  ],
+  "kept_open_tab_ids": [
+    "tab-101",
+    "tab-105"
+  ],
+  "reopen_next_session": [
+    {
+      "tab_id": "tab-103",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "title": "MCP Reference Servers — Structured Tool Schemas & SDK Patterns",
+      "reason": "Workstream reopen policy (prototype-and-experiment-backlog)"
+    },
+    {
+      "tab_id": "tab-106",
+      "url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+      "title": "VendorData December Changelog — Warehouse Streaming & Tier Updates",
+      "reason": "Workstream reopen policy (vendor-and-market-radar, prototype-and-experiment-backlog)"
+    }
+  ],
+  "disambiguation_queue": [
+    {
+      "tab_id": "tab-105",
+      "url": "https://unclassified-portal.example/notes/misc-772",
+      "title": "Untitled Working Scratchpad — Friday Sync",
+      "candidate_workstreams": [
+        "campaign-and-gtm-briefs",
+        "industry-digest-curator",
+        "prototype-and-experiment-backlog"
+      ],
+      "top_confidence": 0.0,
+      "question": "Low routing confidence (0.00) for 'Untitled Working Scratchpad — Friday Sync' (unclassified-portal.example). Which workstream(s) should handle this tab: campaign-and-gtm-briefs, industry-digest-curator, prototype-and-experiment-backlog?"
+    }
+  ],
+  "decisions": [
+    {
+      "tab_id": "tab-101",
+      "url": "https://docs.northstar.example/q1-agentic-onboarding-launch",
+      "title": "Q1 Self-Serve Onboarding Launch & Funnel Positioning Spec",
+      "target_workstreams": [
+        "campaign-and-gtm-briefs"
+      ],
+      "confidence": 1.0,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 1.0,
+        "industry-digest-curator": 0.0,
+        "prototype-and-experiment-backlog": 0.22,
+        "vendor-and-market-radar": 0.22
+      },
+      "requires_disambiguation": false,
+      "clarification_question": null,
+      "matched_memory_rule_id": null,
+      "close_policy": "keep_open",
+      "rationale": "campaign-and-gtm-briefs (1.00: domain:docs.northstar.example, kw:launch, kw:positioning, kw:conversion)"
+    },
+    {
+      "tab_id": "tab-102",
+      "url": "https://social.feed.example/posts/994812-enterprise-agent-evals",
+      "title": "Thread: Why 70% of internal enterprise agent pilots stall at evaluation benchmarks",
+      "target_workstreams": [
+        "industry-digest-curator"
+      ],
+      "confidence": 1.0,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 0.0,
+        "industry-digest-curator": 1.0,
+        "prototype-and-experiment-backlog": 0.58,
+        "vendor-and-market-radar": 0.22
+      },
+      "requires_disambiguation": false,
+      "clarification_question": null,
+      "matched_memory_rule_id": null,
+      "close_policy": "close_after_action",
+      "rationale": "industry-digest-curator (1.00: domain:social.feed.example, kw:benchmark, kw:report, kw:latency)"
+    },
+    {
+      "tab_id": "tab-103",
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "title": "MCP Reference Servers — Structured Tool Schemas & SDK Patterns",
+      "target_workstreams": [
+        "prototype-and-experiment-backlog"
+      ],
+      "confidence": 1.0,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 0.0,
+        "industry-digest-curator": 0.0,
+        "prototype-and-experiment-backlog": 1.0,
+        "vendor-and-market-radar": 0.0
+      },
+      "requires_disambiguation": false,
+      "clarification_question": null,
+      "matched_memory_rule_id": null,
+      "close_policy": "reopen_next_session",
+      "rationale": "prototype-and-experiment-backlog (1.00: domain:github.com, kw:sdk, kw:mcp, kw:agent)"
+    },
+    {
+      "tab_id": "tab-104",
+      "url": "https://research.industrybench.example/enterprise-usage-tiers",
+      "title": "Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging",
+      "target_workstreams": [
+        "campaign-and-gtm-briefs",
+        "vendor-and-market-radar"
+      ],
+      "confidence": 0.58,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 0.58,
+        "industry-digest-curator": 0.0,
+        "prototype-and-experiment-backlog": 0.0,
+        "vendor-and-market-radar": 0.58
+      },
+      "requires_disambiguation": false,
+      "clarification_question": null,
+      "matched_memory_rule_id": null,
+      "close_policy": "close_after_action",
+      "rationale": "campaign-and-gtm-briefs (0.58: kw:conversion, kw:onboarding, kw:funnel); vendor-and-market-radar (0.58: kw:pricing, kw:tier, kw:enterprise)"
+    },
+    {
+      "tab_id": "tab-105",
+      "url": "https://unclassified-portal.example/notes/misc-772",
+      "title": "Untitled Working Scratchpad — Friday Sync",
+      "target_workstreams": [],
+      "confidence": 0.0,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 0.0,
+        "industry-digest-curator": 0.0,
+        "prototype-and-experiment-backlog": 0.0,
+        "vendor-and-market-radar": 0.0
+      },
+      "requires_disambiguation": true,
+      "clarification_question": "Low routing confidence (0.00) for 'Untitled Working Scratchpad — Friday Sync' (unclassified-portal.example). Which workstream(s) should handle this tab: campaign-and-gtm-briefs, industry-digest-curator, prototype-and-experiment-backlog?",
+      "matched_memory_rule_id": null,
+      "close_policy": "keep_open",
+      "rationale": "Confidence below profile disambiguation_threshold; deferred to human."
+    },
+    {
+      "tab_id": "tab-106",
+      "url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+      "title": "VendorData December Changelog — Warehouse Streaming & Tier Updates",
+      "target_workstreams": [
+        "vendor-and-market-radar",
+        "prototype-and-experiment-backlog"
+      ],
+      "confidence": 1.0,
+      "workstream_scores": {
+        "campaign-and-gtm-briefs": 0.0,
+        "industry-digest-curator": 0.0,
+        "prototype-and-experiment-backlog": 0.55,
+        "vendor-and-market-radar": 1.0
+      },
+      "requires_disambiguation": false,
+      "clarification_question": null,
+      "matched_memory_rule_id": "mem-9f31c2a0",
+      "close_policy": "reopen_next_session",
+      "rationale": "vendor-and-market-radar (1.00: domain:changelog.vendordata.example, kw:tier, kw:enterprise, kw:changelog, episodic memory mem-9f31c2a0); prototype-and-experiment-backlog (0.55: episodic memory mem-9f31c2a0)"
+    }
+  ],
+  "artifacts": [
+    {
+      "artifact_id": "art-098f31b0db",
+      "tab_id": "tab-101",
+      "workstream_id": "campaign-and-gtm-briefs",
+      "template_type": "execution_brief",
+      "output_sink": "briefs/gtm_execution_briefs.md",
+      "headline": "[Action Brief] Q1 Self-Serve Onboarding Launch & Funnel Positioning Spec",
+      "markdown_body": "### [Action Brief] Q1 Self-Serve Onboarding Launch & Funnel Positioning Spec\n- **Workstream:** Product Launch & GTM Execution\n- **Source:** [docs.northstar.example](https://docs.northstar.example/q1-agentic-onboarding-launch)\n- **Extracted Signal:** Draft messaging matrix and onboarding conversion targets for the Q1 developer tier rollout.\n- **Recommended Next Action:** Incorporate key findings from `docs.northstar.example` into the active Product Launch & GTM Execution deliverable and assign follow-up owner.\n",
+      "structured_payload": {
+        "source_url": "https://docs.northstar.example/q1-agentic-onboarding-launch",
+        "domain": "docs.northstar.example",
+        "signal_summary": "Draft messaging matrix and onboarding conversion targets for the Q1 developer tier rollout.",
+        "status": "ready_for_execution",
+        "routing_confidence": 1.0,
+        "matched_memory_rule_id": null
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.718082Z"
+    },
+    {
+      "artifact_id": "art-384b33585e",
+      "tab_id": "tab-102",
+      "workstream_id": "industry-digest-curator",
+      "template_type": "digest_snippet",
+      "output_sink": "digest/weekly_digest_drafts.md",
+      "headline": "[Signals & Field Notes] Thread: Why 70% of internal enterprise agent pilots stall at evaluation benchmarks",
+      "markdown_body": "### [Signals & Field Notes] Thread: Why 70% of internal enterprise agent pilots stall at evaluation benchmarks\n**Target Section:** `Signals & Field Notes` *(ephemeral snapshot archived)*\n\n> Field report comparing latency, schema reliability, and adoption across 40 internal workflow rollouts.\n\n**Link:** [Thread: Why 70% of internal enterprise agent pilots stall at evaluation benchmarks](https://social.feed.example/posts/994812-enterprise-agent-evals)\n**Visual Archive:** `screenshots/tab-102-social-thread.png`\n",
+      "structured_payload": {
+        "section": "Signals & Field Notes",
+        "source_url": "https://social.feed.example/posts/994812-enterprise-agent-evals",
+        "quote_or_thesis": "Field report comparing latency, schema reliability, and adoption across 40 internal workflow rollouts.",
+        "ephemeral_archived": true,
+        "routing_confidence": 1.0,
+        "matched_memory_rule_id": null
+      },
+      "screenshot_ref": "screenshots/tab-102-social-thread.png",
+      "created_at": "2026-12-23T06:52:40.718513Z"
+    },
+    {
+      "artifact_id": "art-b00a43b119",
+      "tab_id": "tab-103",
+      "workstream_id": "prototype-and-experiment-backlog",
+      "template_type": "backlog_spec",
+      "output_sink": "backlog/prototype_backlog.md",
+      "headline": "[Prototype Backlog] MCP Reference Servers — Structured Tool Schemas & SDK Patterns",
+      "markdown_body": "### [Prototype Backlog] MCP Reference Servers — Structured Tool Schemas & SDK Patterns\n- **Source Reference:** [MCP Reference Servers — Structured Tool Schemas & SDK Patterns](https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem)\n- **Capability / Thesis:** Open-source MCP server implementation demonstrating typed tool schemas and sandboxed agent execution.\n- **Proposed Experiment:** Build a scoped prototype validating `github.com` capabilities against synthetic benchmark inputs.\n- **Effort Tier:** Scoped Spike (1–2 sessions)\n",
+      "structured_payload": {
+        "source_url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+        "capability_thesis": "Open-source MCP server implementation demonstrating typed tool schemas and sandboxed agent execution.",
+        "effort_tier": "spike",
+        "disposition": "experiment_queue",
+        "routing_confidence": 1.0,
+        "matched_memory_rule_id": null
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.718824Z"
+    },
+    {
+      "artifact_id": "art-1e00718835",
+      "tab_id": "tab-104",
+      "workstream_id": "campaign-and-gtm-briefs",
+      "template_type": "execution_brief",
+      "output_sink": "briefs/gtm_execution_briefs.md",
+      "headline": "[Action Brief] Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging",
+      "markdown_body": "### [Action Brief] Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging\n- **Workstream:** Product Launch & GTM Execution\n- **Source:** [research.industrybench.example](https://research.industrybench.example/enterprise-usage-tiers)\n- **Extracted Signal:** Analysis of enterprise tier pricing, pooled API credits, onboarding conversion targets, and funnel packaging.\n- **Recommended Next Action:** Incorporate key findings from `research.industrybench.example` into the active Product Launch & GTM Execution deliverable and assign follow-up owner.\n",
+      "structured_payload": {
+        "source_url": "https://research.industrybench.example/enterprise-usage-tiers",
+        "domain": "research.industrybench.example",
+        "signal_summary": "Analysis of enterprise tier pricing, pooled API credits, onboarding conversion targets, and funnel packaging.",
+        "status": "ready_for_execution",
+        "routing_confidence": 0.58,
+        "matched_memory_rule_id": null
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.719196Z"
+    },
+    {
+      "artifact_id": "art-6d1ad33ef8",
+      "tab_id": "tab-104",
+      "workstream_id": "vendor-and-market-radar",
+      "template_type": "market_radar_note",
+      "output_sink": "radar/market_capability_notes.md",
+      "headline": "[Market Radar] research.industrybench.example — Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging",
+      "markdown_body": "### [Market Radar] research.industrybench.example — Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging\n- **Vendor / Domain:** `research.industrybench.example` ([link](https://research.industrybench.example/enterprise-usage-tiers))\n- **Observed Positioning / Change:** Analysis of enterprise tier pricing, pooled API credits, onboarding conversion targets, and funnel packaging.\n- **Comparison Impact:** Review against current architecture assumptions and update capability comparison matrix.\n",
+      "structured_payload": {
+        "vendor_domain": "research.industrybench.example",
+        "source_url": "https://research.industrybench.example/enterprise-usage-tiers",
+        "observed_change": "Analysis of enterprise tier pricing, pooled API credits, onboarding conversion targets, and funnel packaging.",
+        "routing_confidence": 0.58,
+        "matched_memory_rule_id": null
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.719212Z"
+    },
+    {
+      "artifact_id": "art-10d12b8fe6",
+      "tab_id": "tab-106",
+      "workstream_id": "vendor-and-market-radar",
+      "template_type": "market_radar_note",
+      "output_sink": "radar/market_capability_notes.md",
+      "headline": "[Market Radar] changelog.vendordata.example — VendorData December Changelog — Warehouse Streaming & Tier Updates",
+      "markdown_body": "### [Market Radar] changelog.vendordata.example — VendorData December Changelog — Warehouse Streaming & Tier Updates\n- **Vendor / Domain:** `changelog.vendordata.example` ([link](https://changelog.vendordata.example/2026-12-streaming-connectors))\n- **Observed Positioning / Change:** Release changelog covering bi-directional warehouse sync and updated enterprise connector packaging.\n- **Comparison Impact:** Review against current architecture assumptions and update capability comparison matrix.\n",
+      "structured_payload": {
+        "vendor_domain": "changelog.vendordata.example",
+        "source_url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+        "observed_change": "Release changelog covering bi-directional warehouse sync and updated enterprise connector packaging.",
+        "routing_confidence": 1.0,
+        "matched_memory_rule_id": "mem-9f31c2a0"
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.719793Z"
+    },
+    {
+      "artifact_id": "art-524df0f54f",
+      "tab_id": "tab-106",
+      "workstream_id": "prototype-and-experiment-backlog",
+      "template_type": "backlog_spec",
+      "output_sink": "backlog/prototype_backlog.md",
+      "headline": "[Prototype Backlog] VendorData December Changelog — Warehouse Streaming & Tier Updates",
+      "markdown_body": "### [Prototype Backlog] VendorData December Changelog — Warehouse Streaming & Tier Updates\n- **Source Reference:** [VendorData December Changelog — Warehouse Streaming & Tier Updates](https://changelog.vendordata.example/2026-12-streaming-connectors)\n- **Capability / Thesis:** Release changelog covering bi-directional warehouse sync and updated enterprise connector packaging.\n- **Proposed Experiment:** Build a scoped prototype validating `changelog.vendordata.example` capabilities against synthetic benchmark inputs.\n- **Effort Tier:** Scoped Spike (1–2 sessions)\n",
+      "structured_payload": {
+        "source_url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+        "capability_thesis": "Release changelog covering bi-directional warehouse sync and updated enterprise connector packaging.",
+        "effort_tier": "spike",
+        "disposition": "experiment_queue",
+        "routing_confidence": 1.0,
+        "matched_memory_rule_id": "mem-9f31c2a0"
+      },
+      "screenshot_ref": null,
+      "created_at": "2026-12-23T06:52:40.719858Z"
+    }
+  ]
+}

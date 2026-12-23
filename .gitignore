@@ -1,0 +1,21 @@
+# Python bytecode & packaging
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Private & local workspace boundary (never commit real user profiles, tabs, or memory to public repo)
+*.local.yaml
+*.local.yml
+*.local.json
+*.local.jsonl
+profiles/private/
+data/private/
+runtime_output/
+.env
+.env.*

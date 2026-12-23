@@ -1,0 +1,56 @@
+{
+  "session_id": "synthetic-session-2026-12-22",
+  "browser": "chrome",
+  "captured_at": "2026-12-22T23:30:00Z",
+  "tabs": [
+    {
+      "tab_id": "tab-101",
+      "window_id": 1,
+      "url": "https://docs.northstar.example/q1-agentic-onboarding-launch",
+      "title": "Q1 Self-Serve Onboarding Launch & Funnel Positioning Spec",
+      "dom_excerpt": "Draft messaging matrix and onboarding conversion targets for the Q1 developer tier rollout.",
+      "is_pinned": true
+    },
+    {
+      "tab_id": "tab-102",
+      "window_id": 1,
+      "url": "https://social.feed.example/posts/994812-enterprise-agent-evals",
+      "title": "Thread: Why 70% of internal enterprise agent pilots stall at evaluation benchmarks",
+      "dom_excerpt": "Field report comparing latency, schema reliability, and adoption across 40 internal workflow rollouts.",
+      "is_pinned": false,
+      "screenshot_path": "screenshots/tab-102-social-thread.png"
+    },
+    {
+      "tab_id": "tab-103",
+      "window_id": 1,
+      "url": "https://github.com/modelcontextprotocol/servers/tree/main/src/filesystem",
+      "title": "MCP Reference Servers — Structured Tool Schemas & SDK Patterns",
+      "dom_excerpt": "Open-source MCP server implementation demonstrating typed tool schemas and sandboxed agent execution.",
+      "is_pinned": false
+    },
+    {
+      "tab_id": "tab-104",
+      "window_id": 1,
+      "url": "https://research.industrybench.example/enterprise-usage-tiers",
+      "title": "Enterprise Pricing Tiers & Usage-Based Onboarding Funnel Packaging",
+      "dom_excerpt": "Analysis of enterprise tier pricing, pooled API credits, onboarding conversion targets, and funnel packaging.",
+      "is_pinned": false
+    },
+    {
+      "tab_id": "tab-105",
+      "window_id": 1,
+      "url": "https://unclassified-portal.example/notes/misc-772",
+      "title": "Untitled Working Scratchpad — Friday Sync",
+      "dom_excerpt": "General logistics notes and calendar placeholders with no explicit project markers.",
+      "is_pinned": false
+    },
+    {
+      "tab_id": "tab-106",
+      "window_id": 1,
+      "url": "https://changelog.vendordata.example/2026-12-streaming-connectors",
+      "title": "VendorData December Changelog — Warehouse Streaming & Tier Updates",
+      "dom_excerpt": "Release changelog covering bi-directional warehouse sync and updated enterprise connector packaging.",
+      "is_pinned": false
+    }
+  ]
+}

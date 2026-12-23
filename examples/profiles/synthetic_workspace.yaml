@@ -1,0 +1,77 @@
+profile_id: synthetic-northstar-cloud
+persona_name: Jordan Vance (Synthetic Demo Persona)
+organization: Northstar Cloud Systems
+disambiguation_threshold: 0.42
+multi_route_delta: 0.14
+ephemeral_domains:
+  - social.feed.example
+  - community.forum.example
+
+workstreams:
+  - id: campaign-and-gtm-briefs
+    name: Product Launch & GTM Execution
+    description: Active campaign planning, product positioning, messaging research, and customer rollout docs.
+    template_type: execution_brief
+    output_sink: briefs/gtm_execution_briefs.md
+    domain_hints:
+      - docs.northstar.example
+      - analytics.northstar.example
+    keyword_hints:
+      - launch
+      - positioning
+      - conversion
+      - onboarding
+      - messaging
+      - funnel
+    default_close_policy: close_after_action
+
+  - id: industry-digest-curator
+    name: Weekly Systems & AI Digest
+    description: High-signal industry essays, benchmarks, and social feed threads curated for weekly synthesis.
+    template_type: digest_snippet
+    output_sink: digest/weekly_digest_drafts.md
+    default_section: Signals & Field Notes
+    domain_hints:
+      - social.feed.example
+      - blog.cloudscale.example
+    keyword_hints:
+      - benchmark
+      - report
+      - latency
+      - thread
+      - adoption
+      - architecture
+    default_close_policy: close_after_action
+
+  - id: prototype-and-experiment-backlog
+    name: R&D Prototype & Skill Backlog
+    description: Open-source SDKs, MCP servers, papers, and API releases queued for hands-on technical spikes.
+    template_type: backlog_spec
+    output_sink: backlog/prototype_backlog.md
+    domain_hints:
+      - github.com
+      - arxiv.org
+    keyword_hints:
+      - sdk
+      - mcp
+      - agent
+      - evaluation
+      - schema
+      - open-source
+    default_close_policy: reopen_next_session
+
+  - id: vendor-and-market-radar
+    name: Vendor & Competitive Capability Radar
+    description: External vendor pricing pages, release changelogs, and packaging updates.
+    template_type: market_radar_note
+    output_sink: radar/market_capability_notes.md
+    domain_hints:
+      - pricing.competitorhq.example
+      - changelog.vendordata.example
+    keyword_hints:
+      - pricing
+      - tier
+      - enterprise
+      - changelog
+      - packaging
+    default_close_policy: close_after_action

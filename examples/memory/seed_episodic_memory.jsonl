@@ -1,0 +1,1 @@
+{"rule_id":"mem-9f31c2a0","domain":"changelog.vendordata.example","pattern":"warehouse","workstreams":["vendor-and-market-radar","prototype-and-experiment-backlog"],"score_boost":0.55,"confirmation_count":2,"note":"Synthetic example rule: warehouse connector changelogs feed both Market Radar and Prototype Backlog.","updated_at":"2026-12-22T20:00:00Z"}

@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Browser Tab Action Orchestrator — Session Exporter",
+  "version": "0.1.0",
+  "description": "Exports active window tabs, readable DOM excerpts, and optional active-tab screenshots as a CapturedSession JSON payload.",
+  "permissions": [
+    "tabs",
+    "activeTab",
+    "scripting",
+    "downloads"
+  ],
+  "action": {
+    "default_title": "Export Tab Session",
+    "default_popup": "popup.html"
+  }
+}
